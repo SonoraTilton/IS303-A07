@@ -1,0 +1,18 @@
+1. I collected data from quotes.toscrape.com. I included 3 pages of quotes in my program,
+    each being assigned to an author, its own text, and tags. 
+2. My fetch_and_parse function ensures that the website is ready for scraping: its address
+    is correct, it is running, and it is not blocking my scraping attempts. This tells my
+    scraping function that it can begin its process. My scrape_quotes function then finds
+    each quote, its text, author, and tags, breaking in between attempts. This data is
+    then passed into store_data, where it is stored in a dictionary, skippingn repeats.
+    The analyze_data function then takes this information and counts the number of quotes
+    per author, as well as the number of quotes per tag. Finally, this analysis is taken
+    into the create_chart function, where it is visualized.
+3. My analysis, both in the table and in the bar chart, revealed that the Albert Einstein
+    was quoted most often. Through my analysis, I also noticed that there is a unique tag,
+    titled "misattributed eleanor roosevelt". I found this humorous.
+4. I made sure to use rate limiting so that I did not bombard the website. I don't have any
+    particular concerns about the data that I collected.
+5. I only ended up scraping the first 3 pages. If I had more time and knowledge, I would have
+    the process attahed to the "next" button in order to ensure that quotes could be added and
+    still taken into account.
